@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Minha Aplicação</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <h1>Minha Aplicação</h1>
+
+  <form id="cadastroForm" onsubmit="event.preventDefault();">
+    <div class="form-group">
+      <label for="select1">Estado:</label>
+      <select id="select1">
+        <option value="">-- Escolha --</option>
+        <option value="PE">Pernambuco</option>
+        <option value="BA">Bahia</option>
+        <option value="CE">Ceará</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="select2">Cidade:</label>
+      <select id="select2">
+        <option value="">-- Escolha --</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <input type="text" id="textoInput" placeholder="Digite alguma coisa..." />
+      <button id="btnEnviar" type="submit">Enviar</button>
+    </div>
+  </form>
+
+  <h3>Texto 1</h3>
+  <div id="areaTexto1"></div>
+
+  <h3>Texto 2</h3>
+  <div id="areaTexto2"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
